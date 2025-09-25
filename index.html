@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>Inayat Hussain - MERN Stack Developer & AI Expert | Portfolio</title>
+    <meta name="description" content="Expert MERN Stack Developer & AI Automation specialist. 10+ projects completed, 6 months internship experience. View my portfolio of modern web applications built with React, Node.js, MongoDB.">
+    <meta name="keywords" content="MERN stack developer, AI automation, React developer, Node.js, MongoDB, full stack developer, web development, portfolio, Bhopal developer">
+    <meta name="author" content="Inayat Hussain">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Inayat Hussain Portfolio">
+    <meta property="og:title" content="Inayat Hussain - MERN Stack Developer & AI Expert">
+    <meta property="og:description" content="Expert MERN Stack Developer with 10+ completed projects and 6 months internship experience. Specializing in AI automation, modern web applications, and full-stack development.">
+    <meta property="og:locale" content="en_US">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Inayat Hussain - MERN Stack Developer & AI Expert">
+    <meta name="twitter:description" content="Expert MERN Stack Developer with 10+ completed projects and 6 months internship experience. Specializing in AI automation and modern web applications.">
+    
+    <!-- Security Headers -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+    
+    <!-- Preload critical resources -->
+    <link rel="preconnect" href="https://resource.trickle.so" crossorigin>
+    <link rel="preconnect" href="https://cdn.tailwindcss.com" crossorigin>
+    <link rel="preconnect" href="https://app.trickle.so" crossorigin>
+    <link rel="dns-prefetch" href="//images.unsplash.com">
+    <link rel="dns-prefetch" href="//cdnjs.cloudflare.com">
+    
+    <!-- Preload critical CSS -->
+    <link rel="preload" href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css"></noscript>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #6366f1;
+            --secondary-color: #f8fafc;
+            --accent-color: #10b981;
+            --text-primary: #0f172a;
+            --text-secondary: #64748b;
+            --gradient-start: #6366f1;
+            --gradient-end: #8b5cf6;
+        }
+    }
+
+    @layer base {
+        * { box-sizing: border-box; }
+        html { 
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        body {
+            @apply font-sans antialiased;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+        img { 
+            max-width: 100%; 
+            height: auto; 
+            loading: lazy;
+        }
+        
+        /* Font display optimization */
+        @font-face {
+            font-family: 'Lucide';
+            font-display: swap;
+        }
+    }
+
+    @layer components {
+        .gradient-text {
+            background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .glass-effect {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            @apply bg-white bg-opacity-10 border border-white border-opacity-20;
+        }
+        
+        .btn-primary {
+            @apply px-6 py-3 sm:px-8 rounded-full font-medium transition-all duration-300;
+            background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
+            @apply text-white shadow-lg hover:shadow-xl transform hover:scale-105 active:scale-95;
+        }
+        
+        .project-card {
+            @apply rounded-xl sm:rounded-2xl overflow-hidden shadow-lg transition-all duration-300;
+            background: linear-gradient(135deg, rgba(255,255,255,0.08), rgba(255,255,255,0.03));
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .project-card:hover {
+            @apply shadow-2xl transform -translate-y-1;
+        }
+    }
+
+    @layer utilities {
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .floating-animation {
+            animation: float 4s ease-in-out infinite;
+        }
+        
+        /* Critical above-the-fold styles - inline for immediate render */
+        .above-fold-critical {
+            background: linear-gradient(135deg, #0f172a, #581c87, #0f172a);
+            min-height: 100vh;
+            color: white;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+        
+        /* Critical loading state */
+        .loading-spinner {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+        
+        /* Mobile-first responsive utilities */
+        .mobile-padding { @apply px-4 sm:px-6 lg:px-8; }
+        .mobile-text { @apply text-sm sm:text-base lg:text-lg; }
+        .mobile-heading { @apply text-2xl sm:text-3xl md:text-4xl lg:text-5xl; }
+        .mobile-hero-text { @apply text-3xl sm:text-4xl md:text-6xl lg:text-7xl xl:text-8xl; }
+        
+        @media (max-width: 640px) {
+            .floating-animation { 
+                animation: float 6s ease-in-out infinite;
+                transform: scale(0.8);
+            }
+        }
+        
+        @media (prefers-reduced-motion: reduce) {
+            .floating-animation { animation: none; }
+            * { transition: none !important; }
+        }
+        
+        @media (max-width: 640px) {
+            .floating-animation { 
+                animation: float 6s ease-in-out infinite;
+                transform: scale(0.8);
+            }
+        }
+        
+        @media (prefers-reduced-motion: reduce) {
+            .floating-animation { animation: none; }
+            * { transition: none !important; }
+        }
+    }
+    </style>
+</head>
+<body class="above-fold-critical">
+    <div id="root">
+        <!-- Optimized loading state for mobile -->
+        <div class="loading-spinner">
+            <div style="
+                width: 3rem;
+                height: 3rem;
+                border: 2px solid transparent;
+                border-top: 2px solid white;
+                border-radius: 50%;
+                animation: spin 1s linear infinite;
+            "></div>
+        </div>
+    </div>
+    
+    <style>
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+    
+    <!-- Load React libraries with error handling -->
+    <script>
+        window.addEventListener('error', function(e) {
+            console.error('Global error:', e.error);
+            document.getElementById('root').innerHTML = '<div style="display: flex; align-items: center; justify-content: center; min-height: 100vh; color: white; text-align: center;"><div><h2>Loading Error</h2><p>Please refresh the page</p></div></div>';
+        });
+        
+        window.addEventListener('unhandledrejection', function(e) {
+            console.error('Unhandled promise rejection:', e.reason);
+        });
+    </script>
+    
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js" 
+            onerror="console.error('Failed to load React'); document.getElementById('root').innerHTML = '<div style=\'color:white;text-align:center;padding:50px;\'>Failed to load required libraries. Please check your internet connection.</div>';"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"
+            onerror="console.error('Failed to load ReactDOM')"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"
+            onerror="console.error('Failed to load Babel')"></script>
+    
+    <!-- Load components with error boundaries -->
+    <script type="text/babel" src="components/Navigation.js" onerror="console.error('Failed to load Navigation')"></script>
+    <script type="text/babel" src="components/Hero.js" onerror="console.error('Failed to load Hero')"></script>
+    <script type="text/babel" src="components/About.js" onerror="console.error('Failed to load About')"></script>
+    <script type="text/babel" src="components/Skills.js" onerror="console.error('Failed to load Skills')"></script>
+    <script type="text/babel" src="components/Projects.js" onerror="console.error('Failed to load Projects')"></script>
+    <script type="text/babel" src="components/Resume.js" onerror="console.error('Failed to load Resume')"></script>
+    <script type="text/babel" src="components/Contact.js" onerror="console.error('Failed to load Contact')"></script>
+    <script type="text/babel" src="app.js" onerror="console.error('Failed to load App')"></script>
+</body>
+</html>

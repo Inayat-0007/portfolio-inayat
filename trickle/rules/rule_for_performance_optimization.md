@@ -1,0 +1,13 @@
+When optimizing website performance
+- Always use production React builds instead of development versions
+- Implement lazy loading for images with proper width/height attributes
+- Use intersection observer instead of scroll events for better performance
+- Add font-display: swap for all custom fonts to improve FCP
+- Minimize render-blocking resources by inlining critical CSS
+- Use proper image dimensions and optimization (WebP when possible)
+- Implement CSP headers and security measures
+- Add preconnect hints for critical third-party domains
+- Use React.StrictMode in production for better performance monitoring
+- Optimize scroll handlers with requestAnimationFrame and passive listeners
+- Remove unused CSS and JavaScript to reduce bundle sizes
+- Ensure charset declaration is at the top of HTML for faster parsing
